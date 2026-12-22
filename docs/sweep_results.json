@@ -1,0 +1,643 @@
+{
+  "preregistered": {
+    "J1_drop_ratio": 0.1,
+    "J2_rssi_dbm": -80.0,
+    "J3_mass_kg": 3.0,
+    "J4_break_n": 50.0
+  },
+  "rows": [
+    {
+      "length_m": 10,
+      "area_mm2": 3.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0004,
+      "mass_kg": 0.424,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 12
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 3.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0011,
+      "mass_kg": 1.059,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 12
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 3.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0022,
+      "mass_kg": 2.119,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 12
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 3.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0044,
+      "mass_kg": 4.238,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 12
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 3.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0088,
+      "mass_kg": 8.476,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": true,
+        "J2": false,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 12
+    },
+    {
+      "length_m": 10,
+      "area_mm2": 2.08,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0007,
+      "mass_kg": 0.314,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 14
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 2.08,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0018,
+      "mass_kg": 0.784,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 14
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 2.08,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0035,
+      "mass_kg": 1.568,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 14
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 2.08,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.007,
+      "mass_kg": 3.136,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 14
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 2.08,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.014,
+      "mass_kg": 6.271,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": true,
+        "J2": false,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 14
+    },
+    {
+      "length_m": 10,
+      "area_mm2": 1.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0011,
+      "mass_kg": 0.245,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 16
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 1.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0028,
+      "mass_kg": 0.611,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 16
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 1.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0056,
+      "mass_kg": 1.223,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 16
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 1.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0111,
+      "mass_kg": 2.446,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 16
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 1.31,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0223,
+      "mass_kg": 4.892,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": true,
+        "J2": false,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 16
+    },
+    {
+      "length_m": 10,
+      "area_mm2": 0.823,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0018,
+      "mass_kg": 0.201,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 18
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 0.823,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0044,
+      "mass_kg": 0.502,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 18
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 0.823,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0089,
+      "mass_kg": 1.005,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 18
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 0.823,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0177,
+      "mass_kg": 2.009,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 18
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 0.823,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0354,
+      "mass_kg": 4.019,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": true,
+        "J2": false,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 18
+    },
+    {
+      "length_m": 10,
+      "area_mm2": 0.518,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0028,
+      "mass_kg": 0.174,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 20
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 0.518,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.007,
+      "mass_kg": 0.434,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 20
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 0.518,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0141,
+      "mass_kg": 0.868,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 20
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 0.518,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0282,
+      "mass_kg": 1.736,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 20
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 0.518,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0563,
+      "mass_kg": 3.472,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": true,
+        "J2": false,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 20
+    },
+    {
+      "length_m": 10,
+      "area_mm2": 0.326,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0045,
+      "mass_kg": 0.156,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 22
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 0.326,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0112,
+      "mass_kg": 0.391,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 22
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 0.326,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0224,
+      "mass_kg": 0.782,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 22
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 0.326,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0447,
+      "mass_kg": 1.564,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 22
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 0.326,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0895,
+      "mass_kg": 3.128,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": true,
+        "J2": false,
+        "J3": false,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 22
+    },
+    {
+      "length_m": 10,
+      "area_mm2": 0.205,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0071,
+      "mass_kg": 0.146,
+      "break_force_n": 300.0,
+      "rssi_dbm": -50.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 24
+    },
+    {
+      "length_m": 25,
+      "area_mm2": 0.205,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0178,
+      "mass_kg": 0.364,
+      "break_force_n": 300.0,
+      "rssi_dbm": -61.9,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 24
+    },
+    {
+      "length_m": 50,
+      "area_mm2": 0.205,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0356,
+      "mass_kg": 0.728,
+      "break_force_n": 300.0,
+      "rssi_dbm": -71.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 24
+    },
+    {
+      "length_m": 100,
+      "area_mm2": 0.205,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.0711,
+      "mass_kg": 1.456,
+      "break_force_n": 300.0,
+      "rssi_dbm": -80.0,
+      "checks": {
+        "J1": true,
+        "J2": true,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "PASS",
+      "awg": 24
+    },
+    {
+      "length_m": 200,
+      "area_mm2": 0.205,
+      "freq_hz": 433000000.0,
+      "coax_fed": false,
+      "drop_ratio": 0.1423,
+      "mass_kg": 2.911,
+      "break_force_n": 300.0,
+      "rssi_dbm": -89.0,
+      "checks": {
+        "J1": false,
+        "J2": false,
+        "J3": true,
+        "J4": true
+      },
+      "verdict": "FAIL",
+      "awg": 24
+    }
+  ],
+  "pass_count": 26,
+  "negative_control_C1_2G4_coax_must_fail": true,
+  "negative_control_C2_thin_wire_must_fail": true
+}
