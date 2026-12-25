@@ -1,5 +1,9 @@
 # cavewire
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/cavewire/commits/main) · **research-os 方法与执行线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 **洞穴系留复合绳物理仿真** · scouting 06 执行仓 · G2 集成缺口
 
 供电（铜阻压降）/ 质量（线密度）/ 抗拉（凯夫拉加强芯）/ 通信（UHF 路径损耗）
